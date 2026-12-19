@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 155" width="100%" role="img" aria-label="Tech Stack and Workflow">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0a0c"/>
+      <stop offset="100%" stop-color="#121216"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <polygon points="12,1 868,1 879,12 879,143 868,154 12,154 1,143 1,12"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .font-ui { font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif; }
+    .font-mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'Consolas', ui-monospace, monospace; }
+    .chip-text { font-family: 'JetBrains Mono', 'Cascadia Code', 'Consolas', ui-monospace, monospace; font-size: 11px; fill: #e5e7eb; }
+    .pulse { animation: pulse 3.2s ease-in-out infinite; }
+    @keyframes pulse {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .pulse { animation: none; }
+    }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="880" height="155" fill="url(#bg)"/>
+  </g>
+  <polygon points="12,1 868,1 879,12 879,143 868,154 12,154 1,143 1,12"
+           fill="none" stroke="#23232c" stroke-width="1.2"/>
+
+  <!-- Column 1: Systems & Core -->
+  <g transform="translate(26, 28)">
+    <circle cx="4" cy="-4" r="2.6" fill="#e5384f" class="pulse"/>
+    <text x="14" y="0" class="font-mono" font-size="11" font-weight="700" letter-spacing="0.8" fill="#f3f4f6">SYSTEMS &amp; CORE</text>
+    <g transform="translate(0, 16)">
+      <rect x="0" y="0" width="54" height="24" rx="3" fill="#17171d" stroke="#2b2b36"/>
+      <text x="27" y="16" text-anchor="middle" class="chip-text">Rust</text>
+      <rect x="62" y="0" width="60" height="24" rx="3" fill="#17171d" stroke="#2b2b36"/>
+      <text x="92" y="16" text-anchor="middle" class="chip-text">Tokio</text>
+      <rect x="130" y="0" width="54" height="24" rx="3" fill="#17171d" stroke="#2b2b36"/>
+      <text x="157" y="16" text-anchor="middle" class="chip-text">Axum</text>
+      <rect x="0" y="32" width="102" height="24" rx="3" fill="#17171d" stroke="#2b2b36"/>
+      <text x="51" y="48" text-anchor="middle" class="chip-text">windows-sys</text>
+      <rect x="110" y="32" width="56" height="24" rx="3" fill="#17171d" stroke="#2b2b36"/>
+      <text x="138" y="48" text-anchor="middle" class="chip-text">Rayon</text>
+      <rect x="0" y="64" width="76" height="24" rx="3" fill="#1c0d11" stroke="#c8283f" stroke-opacity="0.7"/>
+      <text x="38" y="80" text-anchor="middle" class="chip-text">CLI Tools</text>
+    </g>
+  </g>
+
+  <line x1="226" y1="22" x2="226" y2="132" stroke="#1f1f28" stroke-width="1"/>
+
+  <!-- Column 2: Desktop & UI -->
+  <g transform="translate(244, 28)">
+    <circle cx="4" cy="-4" r="2.6" fill="#e5384f" class="pulse"/>
+    <text x="14" y="0" class="font-mono" font-size="11" font-weight="700" letter-spacing="0.8" fill="#f3f4f6">DESKTOP &amp; UI</text>
+    <g transform="translate(0, 16)">
+      <rect x="0" y="0" width="72" height="24" rx="3" fill="#17171d" stroke="#2b2b36"/>
+      <text x="36" y="16" text-anchor="middle" class="chip-text">Tauri 2</text>
+      <rect x="80" y="0" width="90" height="24" rx="3" fill="#17171d" stroke="#2b2b36"/>
+      <text x="125" y="16" text-anchor="middle" class="chip-text">Next.js 14</text>
+      <rect x="0" y="32" width="78" height="24" rx="3" fill="#17171d" stroke="#2b2b36"/>
+      <text x="39" y="48" text-anchor="middle" class="chip-text">React 18</text>
+      <rect x="86" y="32" width="90" height="24" rx="3" fill="#17171d" stroke="#2b2b36"/>
+      <text x="131" y="48" text-anchor="middle" class="chip-text">TypeScript</text>
+      <rect x="0" y="64" width="106" height="24" rx="3" fill="#17171d" stroke="#2b2b36"/>
+      <text x="53" y="80" text-anchor="middle" class="chip-text">Tailwind CSS</text>
+    </g>
+  </g>
+
+  <line x1="444" y1="22" x2="444" y2="132" stroke="#1f1f28" stroke-width="1"/>
+
+  <!-- Column 3: Video & AI -->
+  <g transform="translate(462, 28)">
+    <circle cx="4" cy="-4" r="2.6" fill="#e5384f" class="pulse"/>
+    <text x="14" y="0" class="font-mono" font-size="11" font-weight="700" letter-spacing="0.8" fill="#f3f4f6">VIDEO &amp; AI</text>
+    <g transform="translate(0, 16)">
+      <rect x="0" y="0" width="136" height="24" rx="3" fill="#1c0d11" stroke="#c8283f" stroke-opacity="0.7"/>
+      <text x="68" y="16" text-anchor="middle" class="chip-text">ONNX Runtime (ort)</text>
+      <rect x="0" y="32" width="54" height="24" rx="3" fill="#17171d" stroke="#2b2b36"/>
+      <text x="27" y="48" text-anchor="middle" class="chip-text">RIFE</text>
+      <rect x="62" y="32" width="120" height="24" rx="3" fill="#17171d" stroke="#2b2b36"/>
+      <text x="122" y="48" text-anchor="middle" class="chip-text">DirectML / CUDA</text>
+      <rect x="0" y="64" width="126" height="24" rx="3" fill="#17171d" stroke="#2b2b36"/>
+      <text x="63" y="80" text-anchor="middle" class="chip-text">Video Pipelines</text>
+    </g>
+  </g>
+
+  <line x1="664" y1="22" x2="664" y2="132" stroke="#1f1f28" stroke-width="1"/>
+
+  <!-- Column 4: Gaming & Tools -->
+  <g transform="translate(682, 28)">
+    <circle cx="4" cy="-4" r="2.6" fill="#e5384f" class="pulse"/>
+    <text x="14" y="0" class="font-mono" font-size="11" font-weight="700" letter-spacing="0.8" fill="#f3f4f6">GAMING &amp; TOOLS</text>
+    <g transform="translate(0, 16)">
+      <rect x="0" y="0" width="96" height="24" rx="3" fill="#17171d" stroke="#2b2b36"/>
+      <text x="48" y="16" text-anchor="middle" class="chip-text">PresentMon</text>
+      <rect x="104" y="0" width="56" height="24" rx="3" fill="#17171d" stroke="#2b2b36"/>
+      <text x="132" y="16" text-anchor="middle" class="chip-text">NSIS</text>
+      <rect x="0" y="32" width="84" height="24" rx="3" fill="#17171d" stroke="#2b2b36"/>
+      <text x="42" y="48" text-anchor="middle" class="chip-text">Criterion</text>
+      <rect x="0" y="64" width="122" height="24" rx="3" fill="#1c0d11" stroke="#c8283f" stroke-opacity="0.7"/>
+      <text x="61" y="80" text-anchor="middle" class="chip-text">Live Streaming</text>
+    </g>
+  </g>
+</svg>

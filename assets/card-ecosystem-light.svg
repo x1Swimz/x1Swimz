@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 170" width="440" height="170" role="img" aria-labelledby="card-title">
+  <title id="card-title">X1T Web and Links — Official X1T Hub showcase and creator links</title>
+  <defs>
+    <linearGradient id="chrome" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f2f5fa"/>
+      <stop offset="100%" stop-color="#e8edf5"/>
+    </linearGradient>
+    <linearGradient id="canvasBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="62%" stop-color="#eff3f8"/>
+      <stop offset="100%" stop-color="#fceef1"/>
+    </linearGradient>
+    <radialGradient id="bloom" cx="0.90" cy="0.16" r="0.60">
+      <stop offset="0%" stop-color="#ee455c" stop-opacity="0.13"/>
+      <stop offset="58%" stop-color="#e5384f" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#eff3f8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rimTop" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.72"/>
+      <stop offset="36%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="72%" stop-color="#e5384f" stop-opacity="0.40"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.64"/>
+    </linearGradient>
+    <linearGradient id="sheenGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="48%" stop-color="#ffffff" stop-opacity="0.52"/>
+      <stop offset="54%" stop-color="#ee455c" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="winClip">
+      <rect x="0" y="0" width="440" height="170" rx="10"/>
+    </clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-variant-numeric: tabular-nums; }
+      .sheen { animation: cardSweep 8.5s cubic-bezier(0.4, 0, 0.2, 1) infinite; transform: translateX(-220px); }
+      .pulse-ring { animation: dotPulse 2.8s cubic-bezier(0.16, 1, 0.3, 1) infinite; transform-origin: 22px 152px; }
+      @keyframes cardSweep {
+        0% { transform: translateX(-220px); opacity: 0; }
+        16% { opacity: 1; }
+        56% { transform: translateX(560px); opacity: 1; }
+        72%, 100% { transform: translateX(560px); opacity: 0; }
+      }
+      @keyframes dotPulse {
+        0% { transform: scale(1); opacity: 0.72; }
+        70% { transform: scale(2.5); opacity: 0; }
+        100% { transform: scale(2.5); opacity: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .sheen { animation: none; opacity: 0; transform: translateX(-220px); }
+        .pulse-ring { animation: none; opacity: 0; transform: scale(1); }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#winClip)">
+    <rect x="0" y="0" width="440" height="28" fill="url(#chrome)"/>
+    <circle cx="16" cy="14" r="3.6" fill="#c8283f"/>
+    <circle cx="29" cy="14" r="3.6" fill="#c3ccd8"/>
+    <circle cx="42" cy="14" r="3.6" fill="#c3ccd8"/>
+    <text x="58" y="17.5" class="mono" font-size="10.5" font-weight="600" fill="#11161f">X1T Web</text>
+
+    <rect x="348" y="5" width="80" height="18" rx="9" fill="#c8283f" fill-opacity="0.10" stroke="#c8283f" stroke-opacity="0.40" stroke-width="1"/>
+    <text x="388" y="17.5" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#c8283f">Live Site</text>
+    <line x1="0" y1="28" x2="440" y2="28" stroke="#cbd5e1" stroke-width="1"/>
+
+    <rect x="0" y="28" width="440" height="106" fill="url(#canvasBg)"/>
+    <rect x="0" y="28" width="440" height="106" fill="url(#bloom)"/>
+    <rect x="0" y="28" width="3" height="106" fill="#c8283f"/>
+
+    <text x="20" y="48" class="sans" font-size="17" font-weight="800" letter-spacing="-0.3" fill="#11161f">X1T Web &amp; Links</text>
+    <text x="420" y="47" text-anchor="end" class="mono" font-size="10" fill="#4b5563">Web · Bio</text>
+    <text x="20" y="63" class="sans" font-size="12" fill="#374151">Official X1T Hub showcase, downloads &amp; creator links</text>
+
+    <rect x="20" y="73" width="400" height="22" rx="6" fill="#ffffff" fill-opacity="0.88" stroke="#cbd5e1" stroke-width="1"/>
+    <rect x="26" y="77" width="38" height="14" rx="4" fill="#c8283f" fill-opacity="0.12"/>
+    <text x="45" y="87" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#c8283f">Web</text>
+    <text x="74" y="87.5" class="mono" font-size="11" font-weight="700" fill="#c8283f">x1t-web.vercel.app</text>
+    <text x="408" y="87.5" text-anchor="end" class="sans" font-size="10.5" fill="#4b5563">Next.js Showcase</text>
+
+    <rect x="20" y="100" width="400" height="22" rx="6" fill="#ffffff" fill-opacity="0.88" stroke="#cbd5e1" stroke-width="1"/>
+    <rect x="26" y="104" width="38" height="14" rx="4" fill="#e2e8f0"/>
+    <text x="45" y="114" text-anchor="middle" class="mono" font-size="9.5" font-weight="600" fill="#334155">Links</text>
+    <text x="74" y="114.5" class="mono" font-size="11" font-weight="600" fill="#11161f">yurabio.com/Dataria</text>
+    <text x="408" y="114.5" text-anchor="end" class="sans" font-size="10.5" fill="#4b5563">Creator Hub</text>
+
+    <line x1="0" y1="134" x2="440" y2="134" stroke="#cbd5e1" stroke-width="1"/>
+    <rect x="0" y="135" width="440" height="35" fill="#edf1f6"/>
+    <circle class="pulse-ring" cx="22" cy="152" r="3.5" fill="none" stroke="#c8283f" stroke-width="1.3"/>
+    <circle cx="22" cy="152" r="3.2" fill="#c8283f"/>
+    <text x="34" y="156" class="mono" font-size="10.5" fill="#4b5563">x1t-web.vercel.app</text>
+
+    <rect x="316" y="141" width="108" height="22" rx="6" fill="#c8283f"/>
+    <text x="362" y="155.5" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#ffffff">Visit Website</text>
+    <path d="M407,154.5 L412.5,149 M408.5,149 H412.5 V153" fill="none" stroke="#ffffff" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <g class="sheen">
+      <polygon points="0,0 96,0 32,170 -64,170" fill="url(#sheenGrad)"/>
+    </g>
+
+    <line x1="10" y1="0.8" x2="430" y2="0.8" stroke="url(#rimTop)" stroke-width="1.2"/>
+  </g>
+  <rect x="0.5" y="0.5" width="439" height="169" rx="9.5" fill="none" stroke="#cbd5e1" stroke-width="1"/>
+</svg>

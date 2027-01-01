@@ -38,9 +38,9 @@ Local-first Windows desktop tools built with Rust, Tauri, and Next.js for creato
 ## Recent Releases
 
 <!-- RELEASES:START -->
+- [`v2.2.0`](https://github.com/x1Swimz/x1t-hub/releases/tag/v2.2.0) — X1T Hub v2.2.0 (`2026-12-31`)
 - [`v2.1.0`](https://github.com/x1Swimz/x1t-hub/releases/tag/v2.1.0) — X1T Hub v2.1.0 (`2026-12-25`)
 - [`v2.0.1`](https://github.com/x1Swimz/x1t-hub/releases/tag/v2.0.1) — X1T Hub v2.0.1 (`2026-12-23`)
-- [`v2.0.0`](https://github.com/x1Swimz/x1t-hub/releases/tag/v2.0.0) — X1T Hub v2.0.0 (`2026-12-22`)
 <!-- RELEASES:END -->
 
 ---
